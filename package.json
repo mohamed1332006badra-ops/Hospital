@@ -1,0 +1,19 @@
+{
+  "name": "shifa-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "backend",
+    "admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:admin": "npm --workspace admin run dev",
+    "build:backend": "npm --workspace backend run build",
+    "build:admin": "npm --workspace admin run build",
+    "lint:backend": "npm --workspace backend run lint",
+    "lint:admin": "npm --workspace admin run lint",
+    "prisma:generate": "npm --workspace backend run prisma:generate",
+    "prisma:migrate": "npm --workspace backend run prisma:migrate"
+  }
+}
